@@ -1,0 +1,19 @@
+{
+    "name": "matrizesjs",
+    "version": "1.0.0",
+    "description": "Funções de busca em matriz de veículos",
+    "main": "matrizes.js",
+    "scripts": {
+      "test": "jest"
+    },
+    "keywords": [
+      "javascript",
+      "matriz",
+      "teste"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+      "jest": "^29.7.0"
+    }
+  }
